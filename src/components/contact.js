@@ -1,6 +1,6 @@
 import React from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faInstagram, faGithub } from '@fortawesome/free-brands-svg-icons'
+import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
 import styled from 'styled-components'
 import { motion } from 'framer-motion'
 
@@ -10,22 +10,22 @@ const Contact = () => {
         <div className="text-box">
             <h1>Contact 👋</h1>
             <p className="desc">
-                Just a simple website about movies also games don't know why 😂<br/>
-                <span>📧 E-mail: yosking22@gmail.com</span>
+                Search movies, TV shows and cartoons, powered by the OMDB API.<br/>
+                <span>📧 E-mail: <a href="mailto:yousefMBafa@outlook.com">yousefMBafa@outlook.com</a></span>
             </p>
         </div>
 
         <div className="icons">
-            <h2>Follow us on:</h2>
+            <h2>Find me on:</h2>
             <motion.div className="icon" whileHover={{scale: 1.2}}>  
-                <a href='https://www.instagram.com/i_cabloi/?hl=en'><FontAwesomeIcon transform="grow-10" icon={faInstagram}/></a>
+                <a href='https://www.linkedin.com/in/yousef-bafayad-9417991b3/'><FontAwesomeIcon transform="grow-10" icon={faLinkedin}/></a>
                 <a href='https://github.com/cablooo'><FontAwesomeIcon transform="grow-10" icon={faGithub}/></a>
             </motion.div>
         </div>
 
         <div className="footer">
-            <h3>all the copyrights gose to <a href="https://www.omdbapi.com/">Omdb</a><span>&copy;</span></h3>
-            <h4>This website developed by: <a href="https://github.com/cablooo">Cablo</a></h4>
+            <h3>Movie data provided by <a href="https://www.omdbapi.com/">OMDb API</a></h3>
+            <h4>Built by <a href="https://cablooo.github.io/cablo/">Yousef Bafayad</a></h4>
         </div>
     </StyledContact>
   )
